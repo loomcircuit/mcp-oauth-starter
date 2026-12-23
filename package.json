@@ -1,0 +1,14 @@
+{
+  "name": "mcp-oauth-starter",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Zero-dependency Node.js Streamable-HTTP (/mcp) JSON-RPC 2.0 MCP server with Bearer OAuth scope enforcement.",
+  "main": "src/server.js",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test"
+  }
+}
